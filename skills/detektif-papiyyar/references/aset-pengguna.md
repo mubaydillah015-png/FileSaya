@@ -10,6 +10,7 @@ Claude tidak bisa mengunduh dari Instagram, TikTok, YouTube, atau situs berita. 
 | `FOTO-n` | Foto kejadian | TKP, Barang Bukti | Momen kunci berita, misalnya foto saat kejadian atau foto tokoh di lokasi | JPG atau PNG |
 | `KLIP-n` | Potongan video berita | TKP | 3–6 detik bagian paling penting saja. Watermark media boleh terlihat, karena menjadi kredit sumber. | MP4, rasio bebas |
 | `SS-n` | Screenshot judul artikel atau postingan resmi | TKP, Barang Bukti | Judul berita, nama media, dan tanggal terlihat | PNG, potong rapi di bagian yang penting |
+| `FUNFACT` | Satu funfact ringan | Barang Bukti | Fakta unik atau menghibur yang nyambung dengan topik, plus sumbernya | Teks |
 | `SAKSI-n` | Screenshot komentar netizen | Barang Bukti | 2–4 komentar paling tajam atau paling banyak disukai. Sertakan jumlah suka bila ada. | PNG. Atau cukup salin teks komentarnya, nanti digambar ulang. |
 | `DATA-n` | Data atau angka | Barang Bukti | Angka resmi, grafik, atau tabel dari sumber berita | Screenshot atau tulis angkanya saja |
 | `SUMBER` | Daftar sumber | Semua | Nama media dan tanggal setiap aset | Teks |

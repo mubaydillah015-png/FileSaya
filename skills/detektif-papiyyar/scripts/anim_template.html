@@ -155,6 +155,16 @@ function definisi(kata,ejaan,teks,sorot,x,y,w,ts){
   s+=`<text x="${x+14}" y="${yy}" class="cap" font-size="13" fill="${INK}">${esc(l)}</text>`});
  return A(s,ts,'up',0.4);
 }
+// Kartu funfact: sticky note kuning miring. funfact('QR code awalnya dibikin buat nandain onderdil mobil.','Wikipedia',x,y,w,t)
+function funfact(teks,sumber,x,y,w,ts){
+ const lines=wrap(teks,Math.floor(w/7.6)), h=58+lines.length*18+(sumber?16:0);
+ let s=P(`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#FFE27A"/>`)+`<rect x="${x}" y="${y}" width="${w}" height="10" fill="#f2cf4a"/>`
+  +`<g transform="translate(${x+22},${y+32}) scale(.5)"><circle cy="-4" r="13" fill="#fff" stroke="${INK}" stroke-width="3"/><rect x="-6" y="8" width="12" height="9" fill="#888"/></g>`
+  +`<text x="${x+38}" y="${y+38}" class="hd" font-size="20" fill="${R}">FUNFACT!</text>`;
+ lines.forEach((l,i)=>{s+=`<text x="${x+14}" y="${y+62+i*18}" class="cap" font-size="13" fill="${INK}">${esc(l)}</text>`});
+ if(sumber)s+=`<text x="${x+14}" y="${y+h-8}" class="mono" font-size="9" fill="#6b5a3a">SUMBER: ${esc(sumber)}</text>`;
+ return A(`<g transform="rotate(-3 ${x+w/2} ${y+h/2})">${s}${tape(x+w/2-23,y-6,4)}</g>`,ts,'stamp',0.35);
+}
 // Kartu kata kunci: layar gelap penuh, 1-2 baris Anton raksasa.
 function kartuKunci(l1,l2,ts){return `<rect width="360" height="640" fill="${DARK}"/>`+A(`<text x="180" y="${l2?300:330}" class="hd" font-size="64" fill="#fff" text-anchor="middle">${esc(l1)}</text>`,ts,'stamp',0.3)+(l2?A(`<text x="180" y="370" class="hd" font-size="40" fill="#ff8a9a" text-anchor="middle">${esc(l2)}</text>`,ts+0.35,'pop',0.3):'')}
 // ---------- props ----------

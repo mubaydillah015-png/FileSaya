@@ -59,6 +59,7 @@ Buka `anim.html`. Bagian `const S=[]` berisi **contoh** scene dari episode Rumah
   - `saksi('@nama***', 'teks komentar', 'jumlah suka', x, y, lebar, waktu, 'kata kunci')`.
   - `hitung(['baris 1','baris 2'], 'HASIL', x, y, lebar, waktu, jeda)`.
   - `definisi('kata', 'ejaan', 'arti', 'potongan yang disorot', x, y, lebar, waktu)`.
+  - `funfact('teks funfact', 'sumber', x, y, lebar, waktu)`, sticky note kuning "FUNFACT!".
   - `kartuKunci('KATA', 'BARIS KEDUA', waktu)`, untuk layar gelap penuh.
   - `cap('DUGAAN', x, y, waktu)` dan `tag('MURID SD', x, y, waktu)`.
 - **Contoh scene yang bisa ditiru:**

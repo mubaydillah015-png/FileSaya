@@ -45,6 +45,7 @@ Fungsi pembantu tersedia di `scripts/anim_template.html`.
 | **Foto TKP** | TKP, Barang Bukti | Foto atau frame klip pengguna di dalam bingkai putih ala polaroid, ditempel selotip, bayangan jatuh, label sumber di bawah ("SUMBER: CNN Indonesia"), nomor bukti, cap **DUGAAN** bila perlu | `fotoTKP()` |
 | **Keterangan saksi** | Barang Bukti | Kartu komentar netizen gaya kertas dengan nama akun disamarkan sebagian (`@akun***`), satu kalimat kunci digaris bawah merah. Latar papan gabus agak gelap supaya kartunya menonjol | `saksi()` |
 | **Kotak hitungan** | Barang Bukti | Kertas kraft dengan baris hitungan yang muncul satu per satu, hasil akhir dilingkari spidol merah | `hitung()` |
+| **Funfact** | Barang Bukti | Kartu kuning kecil miring bertuliskan "FUNFACT!" ala sticky note, teks funfact 2–3 baris, ikon bola lampu kecil, sumber di bawah | `funfact()` |
 | **Definisi** | Barang Bukti | Kartu kamus kertas, kata yang dibahas tebal, bagian kalimat penting di-highlight merah | `definisi()` |
 | **Kartu kata kunci** | Hook, Papiyyar, Vonis | Layar gelap `#23262C` penuh, satu atau dua kata Anton raksasa, muncul dengan cap atau hentakan. Bisa langsung disusul visual hiperbola (ledakan kertas, petir coretan) | `kartuKunci()` |
 | **Label perbandingan** | Barang Bukti, Papiyyar | Dua foto berdampingan dengan tag kecil di atas masing-masing, misalnya "MURID SD" vs "WAKIL RAKYAT", benang merah di antaranya | `fotoTKP()` + `tag()` |
