@@ -28,7 +28,7 @@ Isi file pendukung (baca saat tahapnya tiba, tidak perlu semuanya di awal):
    |---|---|---|
    | 0:00–0:05 | **Hook (ToFu)** | Pertanyaan ironi plus teks raksasa. |
    | 0:05–0:20 | **TKP** | Kronologi singkat, footage atau foto berita sebagai "foto TKP". |
-   | 0:20–0:40 | **Barang Bukti (MoFu)** | Hitungan, definisi, data, keterangan saksi (komentar netizen), plus **satu funfact ringan** dari pengguna. Ditandai "Barang bukti pertama… Kedua… Funfact,…". |
+   | 0:20–0:40 | **Barang Bukti (MoFu)** | Hitungan, definisi, data, keterangan saksi (komentar netizen), plus **satu funfact ringan** yang dicari Claude. Ditandai "Barang bukti pertama… Kedua… Funfact,…". |
    | 0:40–0:50 | **Papiyyar, Cong.** | Twist atau kontradiksi utama. Pola: "Papiyyar... [kalimat sarkas], Cong." |
    | 0:50–1:00 | **Vonis dan CTA (BoFu)** | Satu kalimat vonis sarkas, pertanyaan untuk komentar, ajakan follow "kasus berikutnya". |
 
@@ -39,7 +39,7 @@ Isi file pendukung (baca saat tahapnya tiba, tidak perlu semuanya di awal):
    - Sebelum mulai episode baru, sebutkan funnel berikutnya, usulkan topik, lalu **tunggu konfirmasi**.
 4. **Produk dan link afiliasi selalu dikonfirmasi ke pengguna dulu.** Jangan mengarang nama merek, produk, atau kalimat ajakan. Tanyakan produknya, lalu tunjukkan kalimat pengarahnya sebelum naskah final.
 5. **Wajib membedakan DUGAAN dan FAKTA.** Klaim yang belum terbukti selalu disebut "diduga" di narasi dan diberi cap **DUGAAN** di layar. Detektif hanya memvonis **situasi atau ironinya**, tidak menuduh orang melakukan kejahatan. Sebutkan sumber berita di layar.
-6. **Funfact wajib ada di setiap naskah dan selalu dikirim pengguna.** Satu funfact ringan (unik, menghibur, nyambung dengan topik) ditaruh di Barang Bukti, setelah barang bukti kedua. Claude **tidak mengarang funfact**. Kalau pengguna belum mengirim, tanyakan dulu sebelum menulis naskah.
+6. **Funfact wajib ada di setiap naskah, dicari dan disediakan Claude beserta sumbernya.** Satu funfact ringan (unik, menghibur, nyambung dengan topik) ditaruh di Barang Bukti, setelah barang bukti kedua. Claude **mencarinya lewat web search** dan hanya memakai fakta yang ada di sumber yang bisa dicek (situs resmi, media, ensiklopedia). Funfact dan link sumbernya ditunjukkan ke pengguna bersama naskah. Kalau tidak ada fakta yang bisa dipastikan, Claude bilang terus terang dan tidak mengarang.
 7. **Foto tokoh, klip, dan screenshot asli disiapkan pengguna.** Claude tidak bisa mengunduh dari Instagram, TikTok, atau situs berita. Claude memberi daftar persis apa yang perlu disiapkan (`references/aset-pengguna.md`). Kalau aset belum ada, pakai placeholder ilustrasi kertas.
 8. **Persona, palet warna Papiyyar, format narasi, logo, dan @PAPIYYAR tetap sama** di setiap video. Gaya visual video referensi hanya dipinjam tekniknya, bukan warnanya.
 
@@ -51,8 +51,8 @@ Detektif Animasi: cerdas, tenang, agak sarkas. Kalimatnya pendek, seperti detekt
 
 Kerjakan tahap demi tahap. Di akhir setiap tahap, tunjukkan hasilnya lalu **tunggu jawaban pengguna**. Pengguna boleh melompati tahap, misalnya "langsung render". Kalau begitu, ikuti saja.
 
-1. **Konfirmasi proyek.** Sebutkan funnel berikutnya, usulkan topik berita (atau terima topik dari pengguna), dan tanyakan produk kalau MoFu atau BoFu. Minta pengguna mengirim link atau ringkasan beritanya, karena Claude bisa saja tidak bisa membuka situs berita. Minta juga **satu funfact ringan** beserta sumbernya. Tunggu konfirmasi.
-2. **Naskah.** Ikuti `references/naskah.md`. Kirim dalam **satu blok teks** siap salin, dengan **judul atau thumbnail** di atasnya, lalu sebutkan jumlah kata per bagian dan totalnya.
+1. **Konfirmasi proyek.** Sebutkan funnel berikutnya, usulkan topik berita (atau terima topik dari pengguna), dan tanyakan produk kalau MoFu atau BoFu. Minta pengguna mengirim link atau ringkasan beritanya, karena Claude bisa saja tidak bisa membuka situs berita. Pengguna tidak perlu mengirim funfact; Claude yang mencarikan. Tunggu konfirmasi.
+2. **Naskah.** Ikuti `references/naskah.md`. Kirim dalam **satu blok teks** siap salin, dengan **judul atau thumbnail** di atasnya, lalu sebutkan jumlah kata per bagian dan totalnya. Sebelum menulis, cari satu funfact dengan web search; di bawah naskah, tulis funfact itu beserta link sumbernya.
 3. **Storyboard dalam bentuk tabel.** Kolomnya berurutan: `No | Durasi | Bagian | VO (narasi) | Visual dan animasi | Teks di layar | SFX`.
    - Kolom VO diisi persis sesuai naskah.
    - Scene dibagi berdasarkan pergantian ide, dengan visual berganti setiap 2–3 detik.

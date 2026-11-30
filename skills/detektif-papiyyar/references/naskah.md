@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 0:00–0:05 | **Hook (ToFu)** | Pertanyaan ironi plus teks raksasa. Langsung ke kontras paling absurd dari berita. | 8–11 |
 | 0:05–0:20 | **TKP** | Kronologi singkat: siapa, kapan, di mana, apa yang terjadi. Dibuka dengan sapaan yang menganggap penonton sudah dengar beritanya. Footage atau foto berita tampil sebagai "foto TKP". | 30–33 |
-| 0:20–0:40 | **Barang Bukti (MoFu)** | Hitungan, definisi, data, dan keterangan saksi (komentar netizen). Ditandai **"Barang bukti pertama…"** dan **"Kedua…"**, lalu **"Funfact,…"** (satu funfact ringan dari pengguna). Di sini juga eskalasi ("Apalagi…"). | 40–44 (funfact 10–14) |
+| 0:20–0:40 | **Barang Bukti (MoFu)** | Hitungan, definisi, data, dan keterangan saksi (komentar netizen). Ditandai **"Barang bukti pertama…"** dan **"Kedua…"**, lalu **"Funfact,…"** (satu funfact ringan yang dicari Claude). Di sini juga eskalasi ("Apalagi…"). | 40–44 (funfact 10–14) |
 | 0:40–0:50 | **Papiyyar, Cong.** | Twist atau kontradiksi utama yang membalik logika, lalu celetukan **"Papiyyar... [kalimat sarkas], Cong."** | 20–22 |
 | 0:50–1:00 | **Vonis dan CTA (BoFu)** | Satu kalimat vonis sarkas yang mudah dikutip, pertanyaan untuk komentar, ajakan follow untuk kasus berikutnya. | 18–22 |
 
@@ -39,14 +39,18 @@ Cari dulu kontrasnya sebelum menulis apa pun. Kalau tidak ada kontras yang jelas
 - **Barang Bukti:**
   - pertama, data atau hitungan atau definisi;
   - kedua, keterangan saksi atau eskalasi ("Apalagi…");
-  - **funfact**, satu kalimat ringan dari pengguna, dibuka dengan "Funfact," (lihat bagian Funfact di bawah).
+  - **funfact**, satu kalimat ringan yang dicari Claude, dibuka dengan "Funfact," (lihat bagian Funfact di bawah).
   - Klaim yang belum terbukti selalu memakai kata "diduga".
 - **Papiyyar, Cong.:** fakta atau kontradiksi yang membalik dugaan penonton, bukan sekadar info tambahan. Lalu celetukan.
 - **Vonis dan CTA:** satu kalimat vonis yang bisa dijadikan kutipan, misalnya "Adab orang dewasa kalah sama anak SD." Lalu pertanyaan untuk komentar dan ajakan follow.
 
-## Funfact (wajib, dari pengguna)
+## Funfact (wajib, dicari Claude)
 
-- **Sumbernya selalu pengguna.** Claude tidak mencari dan tidak mengarang funfact. Kalau belum dikirim, tanyakan bersamaan dengan ringkasan berita.
+- **Claude yang mencari funfact dan sumbernya**, pakai web search, setelah topik berita dikonfirmasi.
+- **Wajib bersumber nyata.** Pakai hanya fakta yang tertulis di sumber yang bisa dicek: situs resmi (misalnya Bank Indonesia, OJK), media berita, atau ensiklopedia. Jangan menulis dari ingatan saja, dan jangan mengarang angka.
+- **Cek silang** kalau bisa: fakta yang muncul di dua sumber lebih aman. Kalau sumbernya hanya satu dan kurang meyakinkan, pilih funfact lain.
+- **Tunjukkan ke pengguna** di bawah blok naskah: kalimat funfact, link sumber, dan nama sumber singkat untuk ditulis di layar (misalnya "Wikipedia" atau "Bank Indonesia").
+- **Kalau tidak ada fakta yang bisa dipastikan**, bilang terus terang ke pengguna dan usulkan topik funfact lain. Jangan mengisi dengan karangan.
 - **Bentuknya ringan:** unik atau menghibur, tapi tetap nyambung dengan topik. Contoh untuk seri QRIS: "Funfact, QR code awalnya dibikin buat nandain onderdil mobil di pabrik."
 - **Posisinya** di Barang Bukti, setelah barang bukti kedua, dan sebelum twist Papiyyar. Kalau cocok, funfact boleh jadi jembatan ke twist.
 - **Panjangnya** 10–14 kata, diambil dari jatah Barang Bukti (total bagian tetap 40–44 kata). Supaya muat, penyangkalan netral dan barang bukti dipendekkan, tapi tidak dihapus.
@@ -119,7 +123,7 @@ Judul ditulis di atas blok naskah, terpisah dari narasi.
 - [ ] TKP dibuka dengan sapaan "udah tahu".
 - [ ] Bahasa full gaul ("gua/lu"), tanpa makian.
 - [ ] Ada "Barang bukti pertama" dan "Kedua".
-- [ ] Ada satu "Funfact," dari pengguna (10–14 kata), tidak dikarang.
+- [ ] Ada satu "Funfact," (10–14 kata) yang dicari Claude, dengan link sumber nyata yang ditunjukkan ke pengguna.
 - [ ] Ada satu penyangkalan netral.
 - [ ] Ada "Papiyyar... ..., Cong."
 - [ ] Penutup: vonis, pertanyaan komentar, follow plus bocoran kasus berikutnya.
