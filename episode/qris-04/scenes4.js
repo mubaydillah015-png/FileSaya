@@ -1,4 +1,4 @@
-B.length=0;B.push(0,3.55,4.6,8.45,11.8,15.4,17.35,23.1,26.7,30.4,34.35,38.3,43.3,46.45,53.24);
+B.length=0;B.push(0,3.55,4.6,8.45,11.8,15.4,17.35,23.1,26.7,30.4,35.35,40.95,44.95,48.1,53.24);
 const NK=76;
 const kotakAmal=(x,y,s,fake=0)=>`<g transform="translate(${x},${y}) scale(${s})">${P(`<rect x="0" y="40" width="160" height="150" rx="6" fill="#2e6b4f"/><rect x="0" y="30" width="160" height="22" rx="4" fill="#245640"/>`)}<rect x="50" y="34" width="60" height="8" rx="3" fill="#111"/><text x="80" y="74" class="hd" font-size="16" fill="#fff" text-anchor="middle">KOTAK AMAL</text><rect x="35" y="86" width="90" height="90" fill="#fff"/>${qr(40,91,80,6)}${fake>0?`<g transform="translate(${(1-fake)*140} ${-(1-fake)*100}) rotate(${(1-fake)*-25} 80 131)"><rect x="33" y="84" width="94" height="94" fill="#fff" stroke="${R}" stroke-width="2" stroke-dasharray="4 3"/>${qr(40,91,80,13)}</g>`:''}</g>`;
 const rek=(x,y,ts,i)=>A(`<g transform="translate(${x},${y})" filter="url(#sh)"><rect x="-44" y="-26" width="88" height="52" rx="6" fill="#fff"/><rect x="-44" y="-26" width="88" height="14" rx="6" fill="${INK}"/><text x="0" y="-15" class="mono" font-size="8" fill="#fff" text-anchor="middle">REKENING ${i}</text><text x="0" y="12" class="hd" font-size="16" fill="${R}" text-anchor="middle">••• ${i}${i}${i}</text></g>`,ts,'pop');
@@ -50,13 +50,13 @@ S.push(()=>bg('paper')+label('// 03 · BARANG BUKTI')+caption('Gua coba','positi
 // 10 funfact
 S.push(()=>bg('paper')+label('// 03 · BARANG BUKTI')+caption('Funfact','nih.','',0,30.51)
  +funfact('Katanya infak masjid lewat QRIS bisa naik sampai 10 kali lipat.','Dewan Masjid Indonesia (via Republika)',30,140,300,31.3)
- +A(`<text x="180" y="400" class="hd" font-size="72" fill="${R}" text-anchor="middle">×10</text>`,33.06,'stamp',0.3)
+ +A(`<text x="180" y="400" class="hd" font-size="72" fill="${R}" text-anchor="middle">×10</text>`,33.9,'stamp',0.3)
  +D([[T0,'glasses']],232,480,.7));
 // 11 twist
-S.push(()=>{const st=TG<35.45?0:TG<36.66?1:2;let s=bg('paper')+label('// 04 · TWIST')+caption(['Jamaahnya','Tapi kotak amalnya','Yang penuh:'][st],['ikhlas.','kosong.','rekening tersangka.'][st],'',0,[34.46,35.45,36.66][st]);
- s+=A(kotakAmal(20,130,0.95),34.4,'left',0.3);
- if(st>=1)s+=A(`<text x="96" y="330" class="hd" font-size="34" fill="${R}" text-anchor="middle" transform="rotate(-8 96 330)">KOSONG</text>`,35.45,'stamp',0.25);
- if(st>=2){s+=rek(260,170,36.7,1)+rek(260,240,36.9,2)+rek(260,310,37.1,3);for(let k=0;k<3;k++){const p=((TG-36.7)*1.2+k/3)%1;s+=`<circle cx="${120+p*120}" cy="${230-Math.sin(p*Math.PI)*50}" r="8" fill="#e0b84a" stroke="#fff" stroke-width="2"/>`}s+=cap('PENUH',260,380,37.5,-8,22)}
+S.push(()=>{const st=TG<36.65?0:TG<38.40?1:2;let s=bg('paper')+label('// 04 · TWIST')+caption(['Jamaahnya','Tapi kotak amalnya','Yang penuh:'][st],['ikhlas.','kosong.','rekening tersangka.'][st],'',0,[35.45,36.65,38.40][st]);
+ s+=A(kotakAmal(20,130,0.95),35.4,'left',0.3);
+ if(st>=1)s+=A(`<text x="96" y="330" class="hd" font-size="34" fill="${R}" text-anchor="middle" transform="rotate(-8 96 330)">KOSONG</text>`,37.6,'stamp',0.25);
+ if(st>=2){s+=rek(260,170,39.6,1)+rek(260,240,39.8,2)+rek(260,310,40.0,3);for(let k=0;k<3;k++){const p=((TG-39.6)*1.2+k/3)%1;s+=`<circle cx="${120+p*120}" cy="${230-Math.sin(p*Math.PI)*50}" r="8" fill="#e0b84a" stroke="#fff" stroke-width="2"/>`}s+=cap('PENUH',260,380,40.3,-8,22)}
  return s+D([[T0,'squint']],232,480,.65)});
 // 12 PAPIYYAR
 S.push(()=>{const lt=TG-T0;const slash=cl(lt/0.15);const punch=lt<0.5?1+0.35*(1-outCubic(cl(lt/0.5))):1;
@@ -64,22 +64,22 @@ S.push(()=>{const lt=TG-T0;const slash=cl(lt/0.15);const punch=lt<0.5?1+0.35*(1-
  let body=`<rect width="360" height="640" fill="${R}"/><path d="M-20 520 L380 120" stroke="#fff" stroke-width="16"/><path d="M-20 545 L380 145" stroke="${DARK}" stroke-width="6"/>`
  +A(torn(-10,-10,90,90,PAPER,1),T0+0.1,'left',0.2)+A(torn(280,-10,90,90,PAPER,2),T0+0.13,'right',0.2)+A(torn(-10,560,90,90,PAPER,3),T0+0.16,'left',0.2)+A(torn(280,560,90,90,PAPER,4),T0+0.19,'right',0.2)
  +A(`<g transform="rotate(-8 180 150)"><text x="180" y="165" class="hd" font-size="76" fill="#fff" text-anchor="middle" stroke="${DARK}" stroke-width="3" paint-order="stroke">PAPI<tspan fill="${DARK}" stroke="#fff">YY</tspan>AR!</text></g>`,T0+0.12,'stamp',0.22);
- body+=A(darkBox(`PAHALANYA: <tspan fill="#fff">BUAT LU</tspan>`,30,230,300,28,'#ff8a9a',-3),39.59,'left',0.3);
- body+=A(darkBox(`DUITNYA: <tspan fill="#fff">BUAT DIA</tspan>`,30,300,300,28,'#ff8a9a',3),41.08,'right',0.3);
- body+=A(`<text x="290" y="420" class="kw" font-size="40" fill="#fff" text-anchor="middle">Cong.</text>`,42.26,'pop')+D([[T0,'glasses'],[42.26,'squint']],40,430,1.05);
+ body+=A(darkBox(`PAHALANYA: <tspan fill="#fff">BUAT LU</tspan>`,30,230,300,28,'#ff8a9a',-3),42.24,'left',0.3);
+ body+=A(darkBox(`DUITNYA: <tspan fill="#fff">BUAT DIA</tspan>`,30,300,300,28,'#ff8a9a',3),43.42,'right',0.3);
+ body+=A(`<text x="290" y="420" class="kw" font-size="40" fill="#fff" text-anchor="middle">Cong.</text>`,44.4,'pop')+D([[T0,'glasses'],[44.4,'squint']],40,430,1.05);
  const wipe=slash<1?`<rect width="360" height="640" fill="#fff" opacity="${1-slash}"/>`:'';
  return `<g transform="translate(${stut[0]+shake} ${stut[1]}) translate(180 320) scale(${punch}) translate(-180 -320)">${body}</g>${wipe}`});
 // 13 VONIS
-S.push(()=>`<rect width="360" height="640" fill="${DARK}"/>`+label('// 05 · VONIS',1)+caption('Sebelum scan','kotak amal,','',1,43.42)
- +A(phone(125,110,110,150,`<text x="180" y="160" class="mono" font-size="8" fill="#777" text-anchor="middle">BAYAR KE:</text><text x="180" y="190" class="hd" font-size="13" fill="#2e8b57" text-anchor="middle">NAMA MASJID ✓</text>`),45.0,'pop',0.3)
- +A(`<text x="180" y="350" class="hd" font-size="38" fill="#fff" text-anchor="middle">CEK NAMA PENERIMA</text>`,45.04,'stamp',0.3)
- +A(`<text x="180" y="400" class="hd" font-size="40" fill="#ff8a9a" text-anchor="middle">DI LAYAR.</text>`,45.7,'pop',0.3)
+S.push(()=>`<rect width="360" height="640" fill="${DARK}"/>`+label('// 05 · VONIS',1)+caption('Sebelum scan','kotak amal,','',1,45.05)
+ +A(phone(125,110,110,150,`<text x="180" y="160" class="mono" font-size="8" fill="#777" text-anchor="middle">BAYAR KE:</text><text x="180" y="190" class="hd" font-size="13" fill="#2e8b57" text-anchor="middle">NAMA MASJID ✓</text>`),46.5,'pop',0.3)
+ +A(`<text x="180" y="350" class="hd" font-size="38" fill="#fff" text-anchor="middle">CEK NAMA PENERIMA</text>`,46.54,'stamp',0.3)
+ +A(`<text x="180" y="400" class="hd" font-size="40" fill="#ff8a9a" text-anchor="middle">DI LAYAR.</text>`,47.4,'pop',0.3)
  +D([[T0,'glasses']],232,480,.7));
 // 14 PENUTUP
-S.push(()=>{const typed='menurut gua...';const n=Math.max(0,Math.min(typed.length,Math.floor((TG-47.4)*9)));const cur=(TG*2|0)%2?'|':'';
- return bg('paper')+(TG>46.6?Array.from({length:14},(_,i)=>{const t=TG-46.6;const x=(i*53)%340+10,y=-20+((t*(60+i*9))+i*37)%680;return torn(x,y,14,8,i%3?R:'#999',i)}).join(''):'')+label('// penutup')+caption('Menurut lu,','hukumannya apa?','',0,46.54)+head('TULIS DI KOMEN',48.21,125,34)
- +A(P(`<rect x="20" y="145" width="280" height="110" rx="10" fill="#fff"/>`)+`<text x="34" y="173" class="cap" font-size="13" fill="${INK}">Hukuman yang pas buat dia?</text><rect x="34" y="190" width="252" height="40" rx="20" fill="#f1f1f1"/><text x="50" y="215" class="cap" font-size="14" fill="#777">${typed.slice(0,n)}${cur}</text>`,46.9,'pop')
- +A(`<g transform="rotate(-6 180 345)">${P(`<circle cx="180" cy="345" r="54" fill="#fff"/>`)}<g transform="translate(180,345)"><image href="logo-papiyyar.jpg" x="-50" y="-50" width="100" height="100" clip-path="url(#lc2)"/></g>${tape(155,283,8)}</g>`,49.0,'stamp',0.3)
- +A(P(`<rect x="24" y="428" width="196" height="44" rx="22" fill="${R}"/>`)+`<text x="122" y="457" class="hd" font-size="20" fill="#fff" text-anchor="middle">IKUTI @PAPIYYAR</text>`,49.94,'pop')
- +A(`<g transform="rotate(8 90 525)">${P(`<rect x="12" y="505" width="170" height="34" fill="${INK}"/>`)}<text x="97" y="528" class="hd" font-size="16" fill="#fff" text-anchor="middle">KASUS QRIS #5 SEGERA</text></g>`,51.01,'stamp',0.25)
+S.push(()=>{const typed='menurut gua...';const n=Math.max(0,Math.min(typed.length,Math.floor((TG-49.0)*9)));const cur=(TG*2|0)%2?'|':'';
+ return bg('paper')+(TG>48.2?Array.from({length:14},(_,i)=>{const t=TG-48.2;const x=(i*53)%340+10,y=-20+((t*(60+i*9))+i*37)%680;return torn(x,y,14,8,i%3?R:'#999',i)}).join(''):'')+label('// penutup')+caption('Menurut lu,','hukumannya apa?','',0,48.20)+head('TULIS DI KOMEN',49.94,125,34)
+ +A(P(`<rect x="20" y="145" width="280" height="110" rx="10" fill="#fff"/>`)+`<text x="34" y="173" class="cap" font-size="13" fill="${INK}">Hukuman yang pas buat dia?</text><rect x="34" y="190" width="252" height="40" rx="20" fill="#f1f1f1"/><text x="50" y="215" class="cap" font-size="14" fill="#777">${typed.slice(0,n)}${cur}</text>`,48.4,'pop')
+ +A(`<g transform="rotate(-6 180 345)">${P(`<circle cx="180" cy="345" r="54" fill="#fff"/>`)}<g transform="translate(180,345)"><image href="logo-papiyyar.jpg" x="-50" y="-50" width="100" height="100" clip-path="url(#lc2)"/></g>${tape(155,283,8)}</g>`,50.5,'stamp',0.3)
+ +A(P(`<rect x="24" y="428" width="196" height="44" rx="22" fill="${R}"/>`)+`<text x="122" y="457" class="hd" font-size="20" fill="#fff" text-anchor="middle">IKUTI @PAPIYYAR</text>`,50.99,'pop')
+ +A(`<g transform="rotate(8 90 525)">${P(`<rect x="12" y="505" width="170" height="34" fill="${INK}"/>`)}<text x="97" y="528" class="hd" font-size="16" fill="#fff" text-anchor="middle">KASUS QRIS #5 SEGERA</text></g>`,51.57,'stamp',0.25)
  +D([[T0,'point']],232,470,.78)});

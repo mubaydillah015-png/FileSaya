@@ -80,20 +80,20 @@ def riser(d=5): t=t_(d); return mix(lp(noise(d),.05)*(t/d)**2*.4,np.sin(2*np.pi*
 sfx=np.zeros(N+SR*3)
 def at(tm,x,g=1.0):
     s=int(tm*SR); sfx[s:s+len(x)]+=x*g
-cues=[(0.1,whoosh()),(0.3,tape()),(0.6,whoosh(.3),.5),(2.4,stamp()),(2.4,bass(.6)),
+cues=[(0.10,whoosh()),(0.30,tape()),(0.60,whoosh(.3),.5),(2.40,stamp()),(2.40,bass(.6)),
 (3.68,drop(.9),.7),(3.68,scratch(.3)),
-(4.7,whoosh()),(5.6,stamp(),.6),(7.04,rip(.25)),
-(8.6,whoosh()),(9.1,rip(.3)),(9.8,tape()),(10.0,stamp()),(10.6,pop()),
-(11.9,whoosh()),(13.3,tickseq(12,1.3),.5),(14.5,pop()),
-(15.45,whoosh()),(15.9,tape()),(16.2,pop()),(16.5,notif(),.5),
-(17.6,pop()),(20.3,printer(1.2)),(21.7,stamp()),(21.95,scribble(.4)),
-(23.3,pop()),(24.0,pop()),(24.4,pop()),(24.8,pop()),(25.0,scribble(.4)),(25.69,stamp()),
-(26.8,whoosh()),(27.89,stamp()),(28.6,stamp(),.6),
-(30.5,whoosh()),(31.3,stamp(),.6),(33.06,stamp()),(33.06,bass(.6)),
-(34.4,whoosh()),(35.45,stamp()),(35.45,bass(.7,45)),(36.7,jingle(),.5),(37.5,stamp()),
-(38.3,slash()),(38.35,drop()),(38.35,scratch()),(38.45,clang()),(39.59,stamp()),(41.08,stamp()),(42.26,crickets(.6)),
-(45.0,pop()),(45.04,thud(60,.6)),(45.04,stamp(),.6),(45.7,pop()),
-(46.9,notif()),(47.4,tickseq(10,1.2),.4),(49.0,tape()),(49.0,stamp(),.5),(49.94,pop()),(51.01,stamp()),(51.3,jingle())]
+(4.70,whoosh()),(5.60,stamp(),.6),(7.04,rip(.25)),
+(8.60,whoosh()),(9.10,rip(.3)),(9.80,tape()),(10.00,stamp()),(10.60,pop()),
+(11.90,whoosh()),(13.30,tickseq(12,1.3),.5),(14.50,pop()),
+(15.45,whoosh()),(15.90,tape()),(16.20,pop()),(16.50,notif(),.5),
+(17.60,pop()),(20.30,printer(1.2)),(21.70,stamp()),(21.95,scribble(.4)),
+(23.30,pop()),(24.00,pop()),(24.40,pop()),(24.80,pop()),(25.00,scribble(.4)),(25.69,stamp()),
+(26.80,whoosh()),(27.89,stamp()),(28.60,stamp(),.6),
+(30.50,whoosh()),(31.30,stamp(),.6),(33.90,stamp()),(33.90,bass(.6)),
+(35.40,whoosh()),(36.65,stamp()),(36.65,bass(.7,45)),(39.60,jingle(),.5),(40.30,stamp()),
+(40.95,slash()),(41.00,drop()),(41.00,scratch()),(41.10,clang()),(42.24,stamp()),(43.42,stamp()),(44.40,crickets(.6)),
+(46.50,pop()),(46.54,thud(60,.6)),(46.54,stamp(),.6),(47.40,pop()),
+(48.40,notif()),(49.00,tickseq(10,1.2),.4),(50.50,tape()),(50.50,stamp(),.5),(50.99,pop()),(51.57,stamp()),(51.79,jingle())]
 for c in cues: at(c[0],c[1],c[2] if len(c)>2 else 1.0)
 sfx=sfx[:N]
 # ---- music bed ----
@@ -116,12 +116,12 @@ def section(t0,t1,gain=1.0,tense=False,closing=False):
         tm+=beat/2;k+=1
 # ===================== MUSIK (CONTOH) =====================
 # section(mulai,akhir,gain,tegang,penutup). Matikan musik saat momen Papiyyar & jeda dramatis lewat g[...]=0.
-section(0.0,34.3); section(34.3,38.3,1.0,True); section(46.45,53.2,1.1,False,True)
+section(0.0,35.3); section(35.3,40.9,1.0,True); section(48.1,53.2,1.1,False,True)
 # drone gating: off during silence & papiyyar
 g=np.ones(N)
 def fade(t0,t1,v0,v1):
     s,e=int(t0*SR),int(t1*SR); g[s:e]=np.linspace(v0,v1,e-s)
-g[int(38.3*SR):int(43.3*SR)]=0; fade(43.3,44.0,0,.6); fade(52.4,53.15,1,0)
+g[int(40.95*SR):int(44.95*SR)]=0; fade(44.95,45.6,0,.6); fade(52.4,53.15,1,0)
 g[:int(.4*SR)]=np.linspace(0,1,int(.4*SR))
 mus*=g
 def save(fn,x):
