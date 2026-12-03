@@ -80,18 +80,18 @@ def riser(d=5): t=t_(d); return mix(lp(noise(d),.05)*(t/d)**2*.4,np.sin(2*np.pi*
 sfx=np.zeros(N+SR*3)
 def at(tm,x,g=1.0):
     s=int(tm*SR); sfx[s:s+len(x)]+=x*g
-cues=[(0.15,pop()),(0.2,notif(),.5),(4.43,stamp()),(4.43,bass(.6)),
-(5.5,stamp(),.6),(7.5,pop()),(8.3,pop()),(9.1,pop()),(9.8,stamp()),
+cues=[(0.15,pop()),(0.2,notif(),.5),(2.82,stamp()),(2.82,bass(.6)),
+(4.7,stamp(),.6),(7.5,pop()),(8.3,pop()),(9.1,pop()),(9.8,stamp()),
 (11.5,tape()),(12.9,whoosh()),(13.1,scribble(.3)),
 (15.4,pop()),(16.53,stamp()),(18.1,tape()),(18.8,stamp()),(20.0,whoosh()),(20.6,pop()),
 (21.8,whoosh()),(21.95,pop()),(25.49,stamp(),.6),
-(28.5,stamp()),(29.3,scribble(.2)),(29.72,stamp()),(29.72,bass(.5)),
-(30.36,whoosh()),(31.3,stamp(),.6),(32.8,stamp()),
+(28.5,stamp()),(30.2,scribble(.2)),(30.36,stamp()),(30.36,bass(.5)),
+(31.23,whoosh()),(31.8,stamp(),.6),(33.0,stamp()),
 (35.0,whoosh()),(35.6,ding(),.4),(37.49,pop()),
 (38.2,slash()),(38.25,drop()),(38.25,scratch()),(38.35,clang()),(39.95,stamp()),(41.4,stamp()),(42.8,crickets(.45)),
-(43.4,stamp()),(43.4,bass(.6)),(46.7,stamp()),(47.66,stamp(),.6),
-(48.7,tape()),(49.4,pop()),(50.6,stamp()),(51.4,stamp()),(51.4,notif(),.4),
-(53.22,stamp(),.5),(53.3,pop()),(53.7,jingle())]
+(43.4,stamp()),(43.4,bass(.6)),(46.7,stamp()),(49.37,stamp(),.6),
+(50.6,tape()),(51.0,pop()),(53.22,stamp()),(51.8,stamp()),(51.8,notif(),.4),
+(53.95,stamp(),.5),(54.04,pop()),(54.2,jingle())]
 for c in cues: at(c[0],c[1],c[2] if len(c)>2 else 1.0)
 sfx=sfx[:N]
 # ---- music bed ----
@@ -114,12 +114,12 @@ def section(t0,t1,gain=1.0,tense=False,closing=False):
         tm+=beat/2;k+=1
 # ===================== MUSIK (CONTOH) =====================
 # section(mulai,akhir,gain,tegang,penutup). Matikan musik saat momen Papiyyar & jeda dramatis lewat g[...]=0.
-section(0.0,34.9); section(34.9,38.2,1.0,True); section(43.3,54.6,1.1,False,True)
+section(0.0,34.9); section(34.9,38.2,1.0,True); section(43.3,56.1,1.1,False,True)
 # drone gating: off during silence & papiyyar
 g=np.ones(N)
 def fade(t0,t1,v0,v1):
     s,e=int(t0*SR),int(t1*SR); g[s:e]=np.linspace(v0,v1,e-s)
-g[int(38.2*SR):int(43.3*SR)]=0; fade(43.3,43.9,0,.6); fade(53.9,54.6,1,0); g[int(24.2*SR):int(27.0*SR)]*=0.2
+g[int(38.2*SR):int(43.3*SR)]=0; fade(43.3,43.9,0,.6); fade(55.3,56.1,1,0); g[int(24.2*SR):int(27.0*SR)]*=0.2
 g[:int(.4*SR)]=np.linspace(0,1,int(.4*SR))
 mus*=g
 def save(fn,x):
