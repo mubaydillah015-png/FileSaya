@@ -1,4 +1,4 @@
-B.length=0;B.push(0,4.3,11.4,15.2,21.8,26.8,31.1,34.9,38.2,43.3,50.5,53.95,56.174286);
+B.length=0;B.push(0,4.3,11.4,15.2,21.8,26.8,30.2,34.9,38.2,43.3,50.5,53.95,56.174286);
 const N2=85,N3=105;
 const kupon=(x,y,w,ts,big)=>A(`<g>${P(`<rect x="${x}" y="${y}" width="${w}" height="${big?80:56}" rx="6" fill="${DARK}"/>`)}<rect x="${x+8}" y="${y+8}" width="${w-16}" height="${big?64:40}" rx="4" fill="none" stroke="${R}" stroke-width="2" stroke-dasharray="6 4"/><text x="${x+w/2}" y="${y+(big?26:22)}" class="mono" font-size="9" fill="#ccc" text-anchor="middle">KODE REFERRAL</text><text x="${x+w/2}" y="${y+(big?62:42)}" class="hd" font-size="${big?36:22}" fill="#fff" text-anchor="middle" letter-spacing="4">M3C5AJ</text></g>`,ts,'stamp',0.3);
 // 1 HOOK
@@ -32,13 +32,13 @@ S.push(()=>{let s=bg('cork')+label('// 03 · BARANG BUKTI',1)+caption(TG<22.52?'
   s+=A(`<text x="290" y="230" class="hd" font-size="38" fill="#fff" text-anchor="middle" transform="rotate(8 290 220)">TING!</text>`,24.45,'stamp',0.25)+A(darkBox(`<tspan fill="#7fd6a0">NOTIF MUNCUL ✓</tspan>`,150,470,190,22,'#fff',3),25.49,'stamp',0.3)}
  return s});
 // 6 positif: ribet? nggak
-S.push(()=>bg('paper')+label('// 03 · BARANG BUKTI')+caption(TG<28.5?'Gua coba':'Ribet?',TG<30.36?(TG<28.5?'positif dulu.':''):'Nggak.','',0,TG<28.5?26.9:28.5)
+S.push(()=>bg('paper')+label('// 03 · BARANG BUKTI')+caption(TG<28.5?'Gua coba':'Ribet?',TG<29.04?(TG<28.5?'positif dulu.':''):'Nggak.','',0,TG<28.5?26.9:28.5)
  +A(`<text x="180" y="290" class="hd" font-size="70" fill="${INK}" text-anchor="middle">RIBET?</text>`,28.5,'stamp',0.25)
- +(TG>30.2?`<path d="M60 270 L300 240" stroke="${R}" stroke-width="8" stroke-linecap="round" ${draw(250,30.2,0.2)}/>`+A(`<text x="180" y="370" class="hd" font-size="64" fill="#2e8b57" text-anchor="middle">NGGAK.</text>`,30.36,'stamp',0.25):'')
- +D([[T0,'shrug'],[30.36,'point']],232,480,.6));
+ +(TG>28.85?`<path d="M60 270 L300 240" stroke="${R}" stroke-width="8" stroke-linecap="round" ${draw(250,28.85,0.2)}/>`+A(`<text x="180" y="370" class="hd" font-size="64" fill="#2e8b57" text-anchor="middle">NGGAK.</text>`,29.04,'stamp',0.25):'')
+ +D([[T0,'shrug'],[29.04,'point']],232,480,.6));
 // 7 funfact
-S.push(()=>bg('paper')+label('// 03 · BARANG BUKTI')+caption('Fun fact','nih…','',0,31.23)
- +funfact('DANA Bisnis udah dipakai lebih dari 1 juta pelaku usaha.','DANA via RM.ID (2025)',30,130,300,31.8)
+S.push(()=>bg('paper')+label('// 03 · BARANG BUKTI')+caption('Fun fact','nih…','',0,30.36)
+ +funfact('DANA Bisnis udah dipakai lebih dari 1 juta pelaku usaha.','DANA via RM.ID (2025)',30,130,300,31.23)
  +A(`<text x="180" y="360" class="hd" font-size="64" fill="${R}" text-anchor="middle">1 JUTA+</text><text x="180" y="390" class="mono" font-size="11" fill="${INK}" text-anchor="middle">PELAKU USAHA</text>`,33.0,'stamp',0.3)
  +D([[T0,'glasses']],232,480,.6));
 // 8 twist: bukan HP-nya, tapi pemiliknya
